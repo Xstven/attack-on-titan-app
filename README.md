@@ -19,6 +19,7 @@ Aplicación web en React para explorar el universo de *Attack on Titan*. Consume
 - JavaScript (Fetch API, `localStorage`)
 - Oxlint
 - Netlify (despliegue)
+- - Android: versión con WebView que carga la app web
 
 ## Cómo ejecutarlo
 
